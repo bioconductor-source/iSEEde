@@ -1,6 +1,6 @@
 Package: iSEEde
 Title: iSEE extension for panels related to differential expression analysis
-Version: 1.11.0
+Version: 1.12.0
 Date: 2024-10-01
 Authors@R: 
     c(person("Kevin", "Rue-Albrecht", email = "kevinrue67@gmail.com",
